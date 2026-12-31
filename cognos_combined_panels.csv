@@ -1,0 +1,318 @@
+PanelID,Category,Breakdown,Country,Respondents
+D1_P1,JavaScript,,,14943
+D1_P1,SQL,,,12602
+D1_P1,HTML/CSS,,,12410
+D1_P1,TypeScript,,,10709
+D1_P1,Python,,,9590
+D1_P1,Bash/Shell (all shells),,,7244
+D1_P1,C#,,,6340
+D1_P1,Java,,,5982
+D1_P1,PHP,,,4644
+D1_P1,PowerShell,,,3438
+D1_P2,PostgreSQL,,,11514
+D1_P2,MySQL,,,8556
+D1_P2,SQLite,,,7021
+D1_P2,MongoDB,,,5930
+D1_P2,Microsoft SQL Server,,,5870
+D1_P2,Redis,,,5814
+D1_P2,MariaDB,,,3994
+D1_P2,Elasticsearch,,,3491
+D1_P2,Dynamodb,,,2268
+D1_P2,Oracle,,,1907
+D1_P3,Amazon Web Services (AWS),,,10871
+D1_P3,Microsoft Azure,,,6681
+D1_P3,Google Cloud,,,5537
+D1_P3,Cloudflare,,,3874
+D1_P3,Digital Ocean,,,3170
+D1_P3,Firebase,,,3025
+D1_P3,Vercel,,,2875
+D1_P3,Heroku,,,2002
+D1_P3,Netlify,,,1662
+D1_P3,Hetzner,,,1392
+D1_P4,Node.js,,,9230
+D1_P4,React,,,8999
+D1_P4,jQuery,,,4810
+D1_P4,Express,,,4408
+D1_P4,Next.js,,,4399
+D1_P4,ASP.NET CORE,,,4319
+D1_P4,Angular,,,4038
+D1_P4,Vue.js,,,3642
+D1_P4,ASP.NET,,,3094
+D1_P4,Spring Boot,,,2916
+D2_P1,JavaScript,,,11541
+D2_P1,SQL,,,10944
+D2_P1,TypeScript,,,10437
+D2_P1,HTML/CSS,,,10016
+D2_P1,Python,,,8919
+D2_P1,Go,,,5661
+D2_P1,Rust,,,5597
+D2_P1,C#,,,5590
+D2_P1,Bash/Shell (all shells),,,5582
+D2_P1,Java,,,4048
+D2_P2,PostgreSQL,,,12193
+D2_P2,Redis,,,6384
+D2_P2,SQLite,,,6295
+D2_P2,MySQL,,,6204
+D2_P2,MongoDB,,,5618
+D2_P2,Microsoft SQL Server,,,4345
+D2_P2,Elasticsearch,,,3665
+D2_P2,MariaDB,,,3078
+D2_P2,Dynamodb,,,2154
+D2_P2,Supabase,,,1623
+D2_P3,Amazon Web Services (AWS),,,10516
+D2_P3,Microsoft Azure,,,6380
+D2_P3,Google Cloud,,,5431
+D2_P3,Cloudflare,,,4219
+D2_P3,Digital Ocean,,,2908
+D2_P3,Vercel,,,2776
+D2_P3,Firebase,,,2720
+D2_P3,Hetzner,,,1577
+D2_P3,Supabase,,,1368
+D2_P3,Netlify,,,1267
+D2_P4,React,,,8223
+D2_P4,Node.js,,,8096
+D2_P4,Next.js,,,4458
+D2_P4,ASP.NET CORE,,,4166
+D2_P4,Vue.js,,,3903
+D2_P4,Angular,,,3309
+D2_P4,Express,,,3216
+D2_P4,FastAPI,,,2823
+D2_P4,Spring Boot,,,2674
+D2_P4,Svelte,,,2559
+D3_P1,18-24,,,2988
+D3_P1,25-34,,,7788
+D3_P1,35-44,,,5149
+D3_P1,45-54,,,2053
+D3_P1,55-64,,,632
+D3_P1,65+,,,75
+D3_P1,Prefer not to say,,,24
+D3_P1,Under 18,,,136
+D3_P2,Afghanistan,,Afghanistan,13
+D3_P2,Albania,,Albania,10
+D3_P2,Algeria,,Algeria,23
+D3_P2,Andorra,,Andorra,3
+D3_P2,Angola,,Angola,5
+D3_P2,Antigua and Barbuda,,Antigua and Barbuda,1
+D3_P2,Argentina,,Argentina,126
+D3_P2,Armenia,,Armenia,11
+D3_P2,Australia,,Australia,444
+D3_P2,Austria,,Austria,288
+D3_P2,Azerbaijan,,Azerbaijan,13
+D3_P2,Bahrain,,Bahrain,3
+D3_P2,Bangladesh,,Bangladesh,143
+D3_P2,Barbados,,Barbados,1
+D3_P2,Belarus,,Belarus,22
+D3_P2,Belgium,,Belgium,184
+D3_P2,Belize,,Belize,1
+D3_P2,Benin,,Benin,4
+D3_P2,Bhutan,,Bhutan,2
+D3_P2,Bolivia,,Bolivia,12
+D3_P2,Bosnia and Herzegovina,,Bosnia and Herzegovina,24
+D3_P2,Brazil,,Brazil,587
+D3_P2,Brunei Darussalam,,Brunei Darussalam,1
+D3_P2,Bulgaria,,Bulgaria,109
+D3_P2,Burkina Faso,,Burkina Faso,2
+D3_P2,Burundi,,Burundi,2
+D3_P2,Cambodia,,Cambodia,8
+D3_P2,Cameroon,,Cameroon,7
+D3_P2,Canada,,Canada,661
+D3_P2,Cape Verde,,Cape Verde,1
+D3_P2,Central African Republic,,Central African Republic,1
+D3_P2,Chile,,Chile,49
+D3_P2,China,,China,100
+D3_P2,Colombia,,Colombia,86
+D3_P2,"Congo, Republic of the...",,"Congo, Republic of the...",3
+D3_P2,Costa Rica,,Costa Rica,25
+D3_P2,Croatia,,Croatia,53
+D3_P2,Cuba,,Cuba,9
+D3_P2,Cyprus,,Cyprus,18
+D3_P2,Czech Republic,,Czech Republic,217
+D3_P2,Côte d'Ivoire,,Côte d'Ivoire,7
+D3_P2,Democratic Republic of the Congo,,Democratic Republic of the Congo,2
+D3_P2,Denmark,,Denmark,170
+D3_P2,Dominican Republic,,Dominican Republic,18
+D3_P2,Ecuador,,Ecuador,19
+D3_P2,Egypt,,Egypt,75
+D3_P2,El Salvador,,El Salvador,7
+D3_P2,Estonia,,Estonia,38
+D3_P2,Ethiopia,,Ethiopia,16
+D3_P2,Fiji,,Fiji,1
+D3_P2,Finland,,Finland,104
+D3_P2,France,,France,598
+D3_P2,Georgia,,Georgia,26
+D3_P2,Germany,,Germany,1339
+D3_P2,Ghana,,Ghana,24
+D3_P2,Greece,,Greece,127
+D3_P2,Guatemala,,Guatemala,16
+D3_P2,Guyana,,Guyana,1
+D3_P2,Honduras,,Honduras,5
+D3_P2,Hong Kong (S.A.R.),,Hong Kong (S.A.R.),52
+D3_P2,Hungary,,Hungary,120
+D3_P2,Iceland,,Iceland,14
+D3_P2,India,,India,1316
+D3_P2,Indonesia,,Indonesia,136
+D3_P2,"Iran, Islamic Republic of...",,"Iran, Islamic Republic of...",90
+D3_P2,Iraq,,Iraq,12
+D3_P2,Ireland,,Ireland,87
+D3_P2,Isle of Man,,Isle of Man,7
+D3_P2,Israel,,Israel,174
+D3_P2,Italy,,Italy,452
+D3_P2,Jamaica,,Jamaica,4
+D3_P2,Japan,,Japan,96
+D3_P2,Jordan,,Jordan,15
+D3_P2,Kazakhstan,,Kazakhstan,23
+D3_P2,Kenya,,Kenya,74
+D3_P2,Kosovo,,Kosovo,8
+D3_P2,Kuwait,,Kuwait,1
+D3_P2,Kyrgyzstan,,Kyrgyzstan,7
+D3_P2,Latvia,,Latvia,44
+D3_P2,Lebanon,,Lebanon,13
+D3_P2,Lithuania,,Lithuania,64
+D3_P2,Luxembourg,,Luxembourg,18
+D3_P2,Madagascar,,Madagascar,3
+D3_P2,Malawi,,Malawi,4
+D3_P2,Malaysia,,Malaysia,62
+D3_P2,Maldives,,Maldives,4
+D3_P2,Mali,,Mali,1
+D3_P2,Malta,,Malta,8
+D3_P2,Mauritania,,Mauritania,2
+D3_P2,Mauritius,,Mauritius,4
+D3_P2,Mexico,,Mexico,169
+D3_P2,Monaco,,Monaco,2
+D3_P2,Mongolia,,Mongolia,7
+D3_P2,Montenegro,,Montenegro,9
+D3_P2,Morocco,,Morocco,27
+D3_P2,Mozambique,,Mozambique,2
+D3_P2,Myanmar,,Myanmar,7
+D3_P2,Namibia,,Namibia,1
+D3_P2,Nepal,,Nepal,47
+D3_P2,Netherlands,,Netherlands,480
+D3_P2,New Zealand,,New Zealand,132
+D3_P2,Nicaragua,,Nicaragua,8
+D3_P2,Niger,,Niger,1
+D3_P2,Nigeria,,Nigeria,97
+D3_P2,Nomadic,,Nomadic,6
+D3_P2,Norway,,Norway,167
+D3_P2,Oman,,Oman,4
+D3_P2,Pakistan,,Pakistan,151
+D3_P2,Palestine,,Palestine,8
+D3_P2,Panama,,Panama,6
+D3_P2,Paraguay,,Paraguay,21
+D3_P2,Peru,,Peru,30
+D3_P2,Philippines,,Philippines,72
+D3_P2,Poland,,Poland,494
+D3_P2,Portugal,,Portugal,136
+D3_P2,Qatar,,Qatar,3
+D3_P2,Republic of Moldova,,Republic of Moldova,11
+D3_P2,Republic of North Macedonia,,Republic of North Macedonia,16
+D3_P2,Romania,,Romania,166
+D3_P2,Russian Federation,,Russian Federation,126
+D3_P2,Rwanda,,Rwanda,10
+D3_P2,Samoa,,Samoa,1
+D3_P2,Saudi Arabia,,Saudi Arabia,21
+D3_P2,Senegal,,Senegal,2
+D3_P2,Serbia,,Serbia,96
+D3_P2,Sierra Leone,,Sierra Leone,1
+D3_P2,Singapore,,Singapore,65
+D3_P2,Slovakia,,Slovakia,78
+D3_P2,Slovenia,,Slovenia,38
+D3_P2,Somalia,,Somalia,4
+D3_P2,South Africa,,South Africa,119
+D3_P2,South Korea,,South Korea,60
+D3_P2,Spain,,Spain,409
+D3_P2,Sri Lanka,,Sri Lanka,83
+D3_P2,Sudan,,Sudan,3
+D3_P2,Suriname,,Suriname,3
+D3_P2,Sweden,,Sweden,298
+D3_P2,Switzerland,,Switzerland,283
+D3_P2,Syrian Arab Republic,,Syrian Arab Republic,9
+D3_P2,Taiwan,,Taiwan,86
+D3_P2,Tajikistan,,Tajikistan,1
+D3_P2,Thailand,,Thailand,59
+D3_P2,Togo,,Togo,4
+D3_P2,Trinidad and Tobago,,Trinidad and Tobago,3
+D3_P2,Tunisia,,Tunisia,21
+D3_P2,Turkey,,Turkey,213
+D3_P2,Turkmenistan,,Turkmenistan,4
+D3_P2,Uganda,,Uganda,15
+D3_P2,Ukraine,,Ukraine,931
+D3_P2,United Arab Emirates,,United Arab Emirates,47
+D3_P2,United Kingdom,,United Kingdom,1053
+D3_P2,United Republic of Tanzania,,United Republic of Tanzania,15
+D3_P2,United States,,United States,3441
+D3_P2,Uruguay,,Uruguay,45
+D3_P2,Uzbekistan,,Uzbekistan,19
+D3_P2,"Venezuela, Bolivarian Republic of...",,"Venezuela, Bolivarian Republic of...",24
+D3_P2,Viet Nam,,Viet Nam,76
+D3_P2,Yemen,,Yemen,2
+D3_P2,Zambia,,Zambia,5
+D3_P2,Zimbabwe,,Zimbabwe,12
+D3_P3,Associate degree,,,634
+D3_P3,Bachelor's degree,,,8629
+D3_P3,Master's degree,,,5000
+D3_P3,Other,,,190
+D3_P3,Primary school,,,132
+D3_P3,Professional degree,,,661
+D3_P3,Secondary school,,,1143
+D3_P3,Unfinished degree,,,2456
+D3_P4,18-24,Associate degree,,132
+D3_P4,18-24,Bachelor's degree,,1468
+D3_P4,18-24,Master's degree,,299
+D3_P4,18-24,Other,,53
+D3_P4,18-24,Primary school,,25
+D3_P4,18-24,Professional degree,,20
+D3_P4,18-24,Secondary school,,495
+D3_P4,18-24,Unfinished degree,,496
+D3_P4,25-34,Associate degree,,231
+D3_P4,25-34,Bachelor's degree,,3985
+D3_P4,25-34,Master's degree,,2178
+D3_P4,25-34,Other,,76
+D3_P4,25-34,Primary school,,30
+D3_P4,25-34,Professional degree,,157
+D3_P4,25-34,Secondary school,,288
+D3_P4,25-34,Unfinished degree,,843
+D3_P4,35-44,Associate degree,,176
+D3_P4,35-44,Bachelor's degree,,2115
+D3_P4,35-44,Master's degree,,1685
+D3_P4,35-44,Other,,36
+D3_P4,35-44,Primary school,,26
+D3_P4,35-44,Professional degree,,249
+D3_P4,35-44,Secondary school,,197
+D3_P4,35-44,Unfinished degree,,665
+D3_P4,45-54,Associate degree,,68
+D3_P4,45-54,Bachelor's degree,,783
+D3_P4,45-54,Master's degree,,616
+D3_P4,45-54,Other,,12
+D3_P4,45-54,Primary school,,7
+D3_P4,45-54,Professional degree,,153
+D3_P4,45-54,Secondary school,,70
+D3_P4,45-54,Unfinished degree,,344
+D3_P4,55-64,Associate degree,,22
+D3_P4,55-64,Bachelor's degree,,237
+D3_P4,55-64,Master's degree,,196
+D3_P4,55-64,Other,,3
+D3_P4,55-64,Primary school,,4
+D3_P4,55-64,Professional degree,,65
+D3_P4,55-64,Secondary school,,17
+D3_P4,55-64,Unfinished degree,,88
+D3_P4,65+,Associate degree,,4
+D3_P4,65+,Bachelor's degree,,25
+D3_P4,65+,Master's degree,,22
+D3_P4,65+,Other,,1
+D3_P4,65+,Primary school,,2
+D3_P4,65+,Professional degree,,13
+D3_P4,65+,Secondary school,,1
+D3_P4,65+,Unfinished degree,,7
+D3_P4,Prefer not to say,Bachelor's degree,,11
+D3_P4,Prefer not to say,Master's degree,,4
+D3_P4,Prefer not to say,Other,,2
+D3_P4,Prefer not to say,Professional degree,,2
+D3_P4,Prefer not to say,Secondary school,,2
+D3_P4,Prefer not to say,Unfinished degree,,3
+D3_P4,Under 18,Associate degree,,1
+D3_P4,Under 18,Bachelor's degree,,5
+D3_P4,Under 18,Other,,7
+D3_P4,Under 18,Primary school,,38
+D3_P4,Under 18,Professional degree,,2
+D3_P4,Under 18,Secondary school,,73
+D3_P4,Under 18,Unfinished degree,,10
